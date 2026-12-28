@@ -13,7 +13,7 @@ downtify_build_frontend() {
 
     ynh_exec_as_app env HOME="$install_dir" PATH="$path_with_nodejs" \
         DOWNTIFY_BASE_URL="$base_url" \
-        bash -c "cd '$install_dir/frontend' && npm ci --no-audit --no-fund && npm run build"
+        bash -c "cd '$install_dir/frontend' && npm ci --no-audit --no-fund && npm run build" 2>&1
     rm -rf "$install_dir/frontend/node_modules"
 }
 

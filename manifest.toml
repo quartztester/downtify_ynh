@@ -11,14 +11,11 @@ version = "3.16.1~ynh1"
 
 maintainers = ["henriquesebastiao"]
 
-category = "multimedia"
-
 [upstream]
 license = "AGPL-3.0"
 admindoc = "https://downtify.henriquesebastiao.com"
 code = "https://github.com/henriquesebastiao/downtify"
 fund = "https://github.com/sponsors/henriquesebastiao"
-admin = "quartztester"
 
 [integration]
 yunohost = ">= 12.1.17"
@@ -27,7 +24,6 @@ architectures = ["amd64", "arm64"]
 multi_instance = true
 ldap = false
 sso = false
-state = "working"
 disk = "400M"
 ram.build = "1G"
 ram.runtime = "300M"
