@@ -1,0 +1,3 @@
+Downtify is a self-hosted music downloader and player. Paste a Spotify, YouTube Music, Deezer or SoundCloud link and get a tagged music library (MP3, FLAC, M4A, OGG or Opus) with cover art, lyrics and metadata, playable in the browser or through the Subsonic API. It includes a full player with synced lyrics and karaoke, playlist and artist monitoring on a schedule, podcast downloads, accounts with quotas, and library folders that Jellyfin, Navidrome or Plex can pick up.
+
+No Spotify account or API key is needed: metadata comes from public pages and the audio from YouTube Music (YouTube as fallback). The music library is stored in `$data_dir/downloads` and the SQLite database and settings in `$data_dir`.

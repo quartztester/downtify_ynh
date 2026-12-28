@@ -1,0 +1,1 @@
+Une installation fraîche possède un compte : `admin` / `downtify`. Changez le mot de passe dans Settings → General. Downtify gère ses propres comptes et l'OpenID Connect ; le portail YunoHost ne vous connecte pas à l'application.

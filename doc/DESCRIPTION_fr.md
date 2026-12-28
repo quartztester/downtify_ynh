@@ -1,0 +1,1 @@
+Downtify garde sa bibliothèque dans `$data_dir/downloads` et sa base SQLite ainsi que ses réglages dans `$data_dir`. Les métadonnées viennent de pages publiques et l'audio de YouTube Music (YouTube en repli) ; aucune clé API Spotify n'est nécessaire.

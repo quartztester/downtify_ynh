@@ -1,0 +1,15 @@
+--- a/frontend/vite.config.mjs
++++ b/frontend/vite.config.mjs
+@@ -21,8 +21,11 @@
+ // https://vitejs.dev/config/
+ export default defineConfig({
+   plugins: [vue(), tailwindcss()],
++  base: process.env.DOWNTIFY_BASE_URL ? `${process.env.DOWNTIFY_BASE_URL}/` : '/',
+   define: {
+-    'process.env': {},
++    'process.env': JSON.stringify({
++      BASEURL: process.env.DOWNTIFY_BASE_URL || '',
++    }),
+   },
+   build: {
+     rollupOptions: {

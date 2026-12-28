@@ -1,0 +1,68 @@
+#:schema https://raw.githubusercontent.com/YunoHost/apps/main/schemas/manifest.v2.schema.json
+
+packaging_format = 2
+
+id = "downtify"
+name = "Downtify"
+description.en = "Download and play music, playlists and podcasts from streaming links"
+description.fr = "Téléchargez et écoutez musique, playlists et podcasts à partir de liens de streaming"
+
+version = "3.16.1~ynh1"
+
+maintainers = ["henriquesebastiao"]
+
+category = "multimedia"
+
+[upstream]
+license = "AGPL-3.0"
+admindoc = "https://downtify.henriquesebastiao.com"
+code = "https://github.com/henriquesebastiao/downtify"
+fund = "https://github.com/sponsors/henriquesebastiao"
+admin = "quartztester"
+
+[integration]
+yunohost = ">= 12.1.17"
+helpers_version = "2.1"
+architectures = ["amd64", "arm64"]
+multi_instance = true
+ldap = false
+sso = false
+state = "working"
+disk = "400M"
+ram.build = "1G"
+ram.runtime = "300M"
+
+[install]
+    [install.domain]
+    type = "domain"
+
+    [install.path]
+    type = "path"
+    default = "/downtify"
+
+    [install.init_main_permission]
+    type = "group"
+    default = "visitors"
+
+[resources]
+    [resources.sources.main]
+    url = "https://github.com/henriquesebastiao/downtify/archive/refs/tags/3.16.1.tar.gz"
+    sha256 = "d3c3439c1f1ea6e30957f8c5ac4d90580f4afda9e2c9ac0b2742bdb8ae2bb325"
+    autoupdate.strategy = "latest_github_tag"
+
+    [resources.system_user]
+
+    [resources.install_dir]
+
+    [resources.data_dir]
+
+    [resources.permissions]
+    main.url = "/"
+
+    [resources.ports]
+
+    [resources.nodejs]
+    version = "22"
+
+    [resources.apt]
+    packages = "ffmpeg, python3-venv"
